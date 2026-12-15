@@ -14,3 +14,4 @@ https://github.com/dotnet-architecture/eShopModernizing               eshop-csha
 https://github.com/google/guava.git                                   guava-jee
 https://github.com/usestrix/strix.git                                 strix-python
 https://github.com/nopSolutions/nopCommerce                           nopCommerce
+https://github.com/paperless-ngx/paperless-ngx                        paperless-ngx
